@@ -1,0 +1,124 @@
+{
+  "17941": {
+    "ket_index": 2,
+    "density_index": 3
+  },
+  "17942": {
+    "recovered_dims": [
+      2,
+      2,
+      2
+    ],
+    "ket_and_density_ranks": [
+      1,
+      2
+    ]
+  },
+  "17943": {
+    "Kraus": false,
+    "Stinespring": false,
+    "Choi": true,
+    "operator_error": "'Channel cannot be converted to Operator representation'"
+  },
+  "2556": {
+    "matrix_product_state": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "statevector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.64,
+      0.0,
+      0.0,
+      0.36
+    ]
+  },
+  "2557": {
+    "matrix_product_state": [
+      0.64,
+      0.0,
+      0.36,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "statevector": [
+      0.32,
+      0.0,
+      0.18,
+      0.0,
+      0.0,
+      0.32,
+      0.0,
+      0.18
+    ]
+  },
+  "2558": {
+    "matrix_product_state": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "statevector": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "8705": {
+    "order_error": 1.414213562,
+    "shared_shape": [
+      8,
+      8
+    ]
+  },
+  "8706": {
+    "symbolic": 1.0,
+    "numeric": 0.5
+  },
+  "8707": {
+    "optimized": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "explicit": [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        3
+      ]
+    ]
+  }
+}

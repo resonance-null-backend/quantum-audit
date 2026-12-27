@@ -1,0 +1,8 @@
+group,cases,base,weights,spectator,whole,joint
+weights,96,96,0,96,96,0
+spectator,32,32,32,0,32,0
+full,192,192,192,192,0,0
+fullTwice,192,192,192,192,0,0
+controlProduct,32,0,0,0,0,0
+controlAdjacent,32,0,0,0,0,0
+controlSorted,192,0,0,0,0,0

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title description">
+  <title id="title">Qiskit Aer #2556 · 1.00 vs 2.00</title>
+  <desc id="description">Squared magnitudes at indices 4 and 7. Statevector gives 0.64 and 0.36. The matrix product state method gives 1 and 1.</desc>
+  <rect width="1000" height="330" rx="22" fill="#0c1c2b"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <g fill="#bfd0e1" font-size="21" font-weight="bold" letter-spacing="2">
+      <text x="40" y="46">QISKIT AER  /  #2556</text>
+      <text x="960" y="46" text-anchor="end">RESONANCE NULL Ø</text>
+    </g>
+    <path d="M40 68H960" stroke="#324758" stroke-width="2"/>
+    <g fill="#f3f6fa" font-size="29">
+      <text x="40" y="112">statevector</text>
+      <text x="40" y="235">matrix_product_state</text>
+    </g>
+    <path d="M450 119V302" stroke="#cad5df" stroke-dasharray="6 6" stroke-width="2"/>
+    <rect x="40" y="130" width="820" height="51" rx="6" fill="#1e3347"/>
+    <path fill="#71e0c3" d="M46 130H302.4V181H46Q40 181 40 175V136Q40 130 46 130Z"/>
+    <path fill="#9ebafa" d="M302.4 130H444Q450 130 450 136V175Q450 181 444 181H302.4Z"/>
+    <path fill="#71e0c3" d="M46 253H450V304H46Q40 304 40 298V259Q40 253 46 253Z"/>
+    <path fill="#9ebafa" d="M450 253H854Q860 253 860 259V298Q860 304 854 304H450Z"/>
+    <g fill="#0c1c2b" font-size="28" font-weight="bold" text-anchor="middle">
+      <text x="171" y="166">0.64</text>
+      <text x="376" y="166">0.36</text>
+      <text x="245" y="289">1.00</text>
+      <text x="655" y="289">1.00</text>
+    </g>
+    <g text-anchor="end" font-size="34" font-weight="bold">
+      <text fill="#f3f6fa" x="960" y="167">1.00</text>
+      <text fill="#ffbe79" x="960" y="290">2.00</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,220 @@
+{
+  "snapshot_date_utc": "2026-12-27",
+  "source_revisions": {
+    "Qiskit/qiskit": "941bd1a3829407ec5bb6ebedff998528a5e4ee4c",
+    "quantumlib/Cirq": "c4962083ae3bf0a360de4c30ccbbd12499da8d21",
+    "PennyLaneAI/pennylane": "ef4cd918c16250c4652bdd6a69a717975d51567f",
+    "qutip/qutip": "6c23714c89c6ebbb8bacc110692091fd86206902",
+    "Qiskit/qiskit-aer": "cb25c0586c2fdbaf62a402d2b7d166b776f4d145",
+    "Timeroot/Lean-QuantumInfo": "94d3fdd8458f2b63c6893d66b1dc62ee12263044"
+  },
+  "records": [
+    {
+      "repo": "Qiskit/qiskit",
+      "number": 17941,
+      "type": "issue",
+      "url": "https://github.com/Qiskit/qiskit/issues/17941",
+      "user": "resonance-null",
+      "title": "Statevector.evolve returns the wrong basis index when a local operator changes subsystem dimensions",
+      "state": "open",
+      "created": "2026-12-27T19:43:57Z"
+    },
+    {
+      "repo": "Qiskit/qiskit",
+      "number": 17942,
+      "type": "issue",
+      "url": "https://github.com/Qiskit/qiskit/issues/17942",
+      "user": "resonance-null",
+      "title": "DensityMatrix.to_statevector loses subsystem dimensions and changes the Schmidt rank",
+      "state": "open",
+      "created": "2026-12-27T19:44:09Z"
+    },
+    {
+      "repo": "Qiskit/qiskit",
+      "number": 17943,
+      "type": "issue",
+      "url": "https://github.com/Qiskit/qiskit/issues/17943",
+      "user": "resonance-null",
+      "title": "is_unitary depends on the Kraus representation of a Pauli X channel",
+      "state": "open",
+      "created": "2026-12-27T19:44:19Z"
+    },
+    {
+      "repo": "Qiskit/qiskit-aer",
+      "number": 2556,
+      "type": "issue",
+      "url": "https://github.com/Qiskit/qiskit-aer/issues/2556",
+      "user": "resonance-null",
+      "title": "MPS partial initialize returns a statevector with squared norm 2",
+      "state": "open",
+      "created": "2026-12-27T19:44:04Z"
+    },
+    {
+      "repo": "Qiskit/qiskit-aer",
+      "number": 2557,
+      "type": "issue",
+      "url": "https://github.com/Qiskit/qiskit-aer/issues/2557",
+      "user": "resonance-null",
+      "title": "MPS initialization of the middle qubit changes an independent Bell pair",
+      "state": "open",
+      "created": "2026-12-27T19:44:14Z"
+    },
+    {
+      "repo": "Qiskit/qiskit-aer",
+      "number": 2558,
+      "type": "issue",
+      "url": "https://github.com/Qiskit/qiskit-aer/issues/2558",
+      "user": "resonance-null",
+      "title": "MPS full-register initialize uses stale qubit order after a nonadjacent CX",
+      "state": "open",
+      "created": "2026-12-27T19:44:24Z"
+    },
+    {
+      "repo": "quantumlib/Cirq",
+      "number": 8705,
+      "type": "issue",
+      "url": "https://github.com/quantumlib/Cirq/issues/8705",
+      "user": "resonance-null",
+      "title": "PauliSumExponential.matrix depends on summand order and counts shared qubits twice",
+      "state": "open",
+      "created": "2026-12-27T18:51:13Z"
+    },
+    {
+      "repo": "quantumlib/Cirq",
+      "number": 8706,
+      "type": "issue",
+      "url": "https://github.com/quantumlib/Cirq/issues/8706",
+      "user": "resonance-null",
+      "title": "Resolving PhasedISwapPowGate drops global_shift and changes a controlled measurement",
+      "state": "open",
+      "created": "2026-12-27T18:51:24Z"
+    },
+    {
+      "repo": "quantumlib/Cirq",
+      "number": 8707,
+      "type": "issue",
+      "url": "https://github.com/quantumlib/Cirq/issues/8707",
+      "user": "resonance-null",
+      "title": "ZPowGate.controlled changes a qutrit target into a qubit for one or two controls",
+      "state": "open",
+      "created": "2026-12-27T18:51:37Z"
+    },
+    {
+      "repo": "PennyLaneAI/pennylane",
+      "number": 10867,
+      "type": "pr",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10867",
+      "user": "resonance-null",
+      "title": "Preserve the relative phase when simplifying a controlled U2",
+      "state": "open",
+      "draft": true,
+      "created": "2026-12-27T19:15:45Z",
+      "head": "7bb8fcf029af26d81d825ff44dfc778f01259b32",
+      "base": "ef4cd918c16250c4652bdd6a69a717975d51567f"
+    },
+    {
+      "repo": "PennyLaneAI/pennylane",
+      "number": 10868,
+      "type": "pr",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10868",
+      "user": "resonance-null",
+      "title": "Keep the batch axis in Controlled2.compute_eigvals",
+      "state": "open",
+      "draft": true,
+      "created": "2026-12-27T19:15:59Z",
+      "head": "e34e6916aa578d145d31c8051e77f06689441aa5",
+      "base": "ef4cd918c16250c4652bdd6a69a717975d51567f"
+    },
+    {
+      "repo": "PennyLaneAI/pennylane",
+      "number": 10869,
+      "type": "pr",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10869",
+      "user": "resonance-null",
+      "title": "Preserve contiguous shot bins in sample statistics and counts",
+      "state": "open",
+      "draft": true,
+      "created": "2026-12-27T19:21:31Z",
+      "head": "0b3f1eb257427640f634cb3449999a1bf4be4cc0",
+      "base": "ef4cd918c16250c4652bdd6a69a717975d51567f"
+    },
+    {
+      "repo": "qutip/qutip",
+      "number": 3239,
+      "type": "pr",
+      "url": "https://github.com/qutip/qutip/pull/3239",
+      "user": "resonance-null",
+      "title": "Convert Choi and chi channels before subsystem application",
+      "state": "open",
+      "draft": true,
+      "created": "2026-12-27T19:16:07Z",
+      "head": "9e624b89440c17cfb0c2b8de528c05e543e054c2",
+      "base": "6c23714c89c6ebbb8bacc110692091fd86206902"
+    },
+    {
+      "repo": "qutip/qutip",
+      "number": 3240,
+      "type": "pr",
+      "url": "https://github.com/qutip/qutip/pull/3240",
+      "user": "resonance-null",
+      "title": "Check trace preservation in the Choi basis for chi channels",
+      "state": "open",
+      "draft": true,
+      "created": "2026-12-27T19:16:15Z",
+      "head": "d3d3e5f7a49ba3d657c0122e304aab45a5eeee64",
+      "base": "6c23714c89c6ebbb8bacc110692091fd86206902"
+    },
+    {
+      "repo": "qutip/qutip",
+      "number": 3241,
+      "type": "pr",
+      "url": "https://github.com/qutip/qutip/pull/3241",
+      "user": "resonance-null",
+      "title": "Avoid cancellation in logarithmic_negativity for strongly squeezed states",
+      "state": "open",
+      "draft": true,
+      "created": "2026-12-27T19:16:23Z",
+      "head": "adfc1326781af42ec424675f89f3ac6548952fb3",
+      "base": "6c23714c89c6ebbb8bacc110692091fd86206902"
+    },
+    {
+      "repo": "Timeroot/Lean-QuantumInfo",
+      "number": 40,
+      "type": "pr",
+      "url": "https://github.com/Timeroot/Lean-QuantumInfo/pull/40",
+      "user": "resonance-null",
+      "title": "Fix QASM SWAP acting as the identity and prove its action on amplitudes",
+      "state": "open",
+      "draft": false,
+      "created": "2026-12-27T18:03:20Z",
+      "head": "9da932b261524065dc0540e5b610be9391b7f5b2",
+      "base": "94d3fdd8458f2b63c6893d66b1dc62ee12263044"
+    },
+    {
+      "repo": "Timeroot/Lean-QuantumInfo",
+      "number": 41,
+      "type": "pr",
+      "url": "https://github.com/Timeroot/Lean-QuantumInfo/pull/41",
+      "user": "resonance-null",
+      "title": "Correct the stabilizer degeneracy criterion for the five-qubit code",
+      "state": "open",
+      "draft": false,
+      "created": "2026-12-27T18:05:49Z",
+      "head": "06fa79f1d7cda254e2585576efb194f9e39299bb",
+      "base": "94d3fdd8458f2b63c6893d66b1dc62ee12263044"
+    },
+    {
+      "repo": "Timeroot/Lean-QuantumInfo",
+      "number": 42,
+      "type": "pr",
+      "url": "https://github.com/Timeroot/Lean-QuantumInfo/pull/42",
+      "user": "resonance-null",
+      "title": "Keep QASM gate constants resolved across caller namespaces",
+      "state": "open",
+      "draft": false,
+      "created": "2026-12-27T18:22:08Z",
+      "head": "dd729c447b2c8ee1c0069cd6776b9c4e000ee532",
+      "base": "94d3fdd8458f2b63c6893d66b1dc62ee12263044"
+    }
+  ]
+}

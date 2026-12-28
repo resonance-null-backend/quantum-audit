@@ -1,0 +1,15 @@
+diff --git a/src/simulators/matrix_product_state/matrix_product_state_internal.cpp b/src/simulators/matrix_product_state/matrix_product_state_internal.cpp
+index c29fb63..2abec92 100644
+--- a/src/simulators/matrix_product_state/matrix_product_state_internal.cpp
++++ b/src/simulators/matrix_product_state/matrix_product_state_internal.cpp
+@@ -1755,6 +1755,8 @@ void MPS::apply_initialize(const reg_t &qubits, const cvector_t &statevector,
+   for (uint_t i = 0; i < num_qubits; i++)
+     output_qubits[i] = num_qubits - 1 - i;
+-  permute_all_qubits(statevector, internal_qubits, output_qubits,
+-                     reordered_statevector);
++  // Modified for the Resonance Null experiment on Aer #2558.
++  // Full initialization rebuilds the chain in logical order.
++  const auto &order = num_qubits == num_qubits_ ? qubits : internal_qubits;
++  permute_all_qubits(statevector, order, output_qubits, reordered_statevector);
+
+   if (num_qubits == num_qubits_)

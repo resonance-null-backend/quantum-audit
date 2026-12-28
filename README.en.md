@@ -20,9 +20,9 @@ In **Qiskit Aer #2556**, we ran one circuit with two simulation methods. The two
 
 The chart uses the squared magnitudes from the saved simulation state. For a normalized state they must sum to 1. We can detect the discrepancy before sampling any measurement outcomes.
 
-We then isolated three causes in Aer. Across **768 deliberately selected cases**, the number of discrepancies fell **from 512 to 0** with the three local changes combined. All 256 controls matched on every build. The sample cannot estimate the error rate of arbitrary circuits.
+We then isolated three causes in Aer. Across **768 deliberately selected cases**, the number of discrepancies fell **from 512 to 0** with the three experimental patches combined. All 256 controls matched on every build. The sample cannot estimate the error rate of arbitrary circuits.
 
-[Five builds compared](evidence/README.md) · [Counts by case](evidence/aer.csv) · [Runnable examples](reproduce/examples.py)
+[Reproduce all five builds](reproduce/README.md) · [Comparison](evidence/README.md) · [Counts by case](evidence/aer.csv) · [Runnable examples](reproduce/examples.py)
 
 ## All 18 submissions
 
@@ -68,7 +68,7 @@ Each link opens the original report or proposal with its current status, support
 
 For each case we recorded the source revision and expected result. We compared the output with an independent formula, an equivalent representation or a proof in Lean. Where possible we restored the original code and checked that the failure returned.
 
-This repository contains CPU examples for all nine issues. The nine PRs link to their implementation and tests. The experimental fixes associated with issues remain local.
+This repository contains CPU examples for all nine issues. The nine PRs link to their implementation and tests. For Aer #2556–2558 we also publish three patches and a [runner](reproduce/run_all.sh). The patches are intended for reproducing the experiment on the pinned Aer revision.
 
 **Submitted by** [resonance-null](https://github.com/resonance-null). OpenAI Codex assisted with investigation, implementation, tests and writing. This is an independent audit. Upstream maintainers decide which changes to accept.
 

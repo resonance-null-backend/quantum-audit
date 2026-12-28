@@ -19,11 +19,11 @@
 - Випадок рахували один раз, якщо хоча б один із 64 елементів відрізнявся більш ніж на 10⁻⁹ або різниця була нескінченною чи невизначеною.
 - Варіювали два способи сингулярного розкладу, два напрями перестановки кубітів і вісім початкових значень генератора. Для кожної з 32 комбінацій виконали 24 перевірки. Це цільова вибірка з повторами, а не 768 незалежних дефектів.
 - До контрольної групи входять 32 підготовки незаплутаної пари, 32 випадки із сусідньою парою Белла та 192 повні ініціалізації без попереднього порушення порядку.
-- Номери в заголовках позначають пов’язані звіти. Чотири змінені збірки експериментальні. Опублікована програма відтворює початкову колонку. Для перевірки решти потрібні локальні зміни, які не входять до цього репозиторію.
+- Номери в заголовках позначають пов’язані звіти. [Інструкція для всіх п’яти збірок](../reproduce/README.md) містить три експериментальні патчі. Скрипт застосовує їх окремо й разом та звіряє всі 35 значень із [CSV](aer.csv). У таблиці вище три контрольні групи об’єднано в один рядок.
 
 ### Reading the evidence
 
-Each column counts mismatches on the same inputs. From left to right after the case count, the builds are the original, each of three isolated experiments (weights, spectator, whole register) and the combined local build. The last four columns are recorded results. The [C++ probe](../reproduce/aer_grid.cpp) can independently reproduce the original column without those changes.
+Each column counts mismatches on the same inputs. The [runner](../reproduce/run_all.sh) builds the same [C++ probe](../reproduce/aer_grid.cpp) against the original source, each of three isolated experiments (weights, spectator, whole register) and the combined changes. The CSV keeps the three control groups separate, giving seven rows per build. [Reproduce all 35 measurements](../reproduce/README.md).
 
 A case fails if the maximum entrywise absolute error between the two outer products exceeds `1e-9` or is nonfinite. Each outer product has 64 complex entries. The reference comes from direct amplitude placement in logical bit order. No normalization is applied to the output.
 

@@ -1,0 +1,16 @@
+diff --git a/src/simulators/matrix_product_state/matrix_product_state_internal.cpp b/src/simulators/matrix_product_state/matrix_product_state_internal.cpp
+index c29fb63..83d9996 100644
+--- a/src/simulators/matrix_product_state/matrix_product_state_internal.cpp
++++ b/src/simulators/matrix_product_state/matrix_product_state_internal.cpp
+@@ -1899,6 +1899,11 @@ void MPS::initialize_component_internal(const reg_t &qubits,
+   for (uint_t i = first; i <= last; i++) {
+     q_reg_[i] = qubits_mps.q_reg_[i - first];
+   }
++  // Modified for the Resonance Null experiment on Aer #2556.
++  // The internal bonds carry the Schmidt coefficients of the new state.
++  for (uint_t i = first; i < last; ++i) {
++    lambda_reg_[i] = qubits_mps.lambda_reg_[i - first];
++  }
+ }
+
+ void MPS::reset(const reg_t &qubits, RngEngine &rng) {

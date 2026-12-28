@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "To cite the quantum software audit and its reproduction kit, use this release."
+title: "Quantum software audit: six libraries, executable examples and a controlled MPS comparison"
+type: software
+authors:
+  - name: "Resonance Null"
+    website: "https://resonance-null.github.io/"
+repository-code: "https://github.com/resonance-null-backend/quantum-audit"
+url: "https://resonance-null.github.io/research/"
+version: "1.0.0"
+date-released: "2026-12-28"
+abstract: >-
+  Nine examples using public Python APIs, a native matrix product state
+  comparison on 768 selected cases, and a record of nine proposed changes.
+  The public probe reproduces the original Aer baseline. Four experimental
+  build columns are provided as recorded observations.
+keywords:
+  - quantum software
+  - software testing
+  - matrix product states
+  - formal verification

@@ -4,6 +4,8 @@
 
 [Four research notes with interactive examples](https://resonance-null.github.io/research/) · [SWAP in Lean](https://resonance-null.github.io/research/swap/) · [State normalization in Aer](https://resonance-null.github.io/research/norm/)
 
+[Three standard-library Python experiments](reproduce/three-controls.ipynb) · [Open in Colab](https://colab.research.google.com/github/resonance-null-backend/quantum-audit/blob/main/reproduce/three-controls.ipynb)
+
 We checked selected mathematical operations in **six libraries** on a home PC. The work took **2 hours and 27 minutes** from the start of the source checkouts to the last of **18 GitHub submissions**. All checks ran without quantum hardware.
 
 **9 issue reports · 9 proposed fixes**

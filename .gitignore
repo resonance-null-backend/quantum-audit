@@ -3,3 +3,5 @@ __pycache__/
 /aer-source/
 /observed.json
 /baseline.txt
+/actual.csv
+/aer-baseline/

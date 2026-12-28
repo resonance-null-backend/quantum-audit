@@ -1,4 +1,4 @@
-"""Check the frozen report, and optionally the output of the C++ baseline."""
+"""Check the frozen report, a baseline file, or all five native runs."""
 import csv
 import json
 from pathlib import Path
@@ -16,6 +16,35 @@ def read(path):
 def require(ok, message):
     if not ok:
         raise SystemExit(message)
+
+
+BUILDS = ("base", "weights", "spectator", "whole", "joint")
+
+
+def check_run(rows, build, path):
+    expected = {r["group"]: f"{r[build]}/{r['cases']}" for r in rows}
+    measured = {}
+    for line in path.read_text().splitlines():
+        fields = line.split()
+        require(len(fields) == 2, f"{build}: malformed row {line!r}")
+        group, value = fields
+        require(group in expected and group not in measured, f"{build}: unexpected or repeated {group}")
+        require(value == expected[group], f"{build}/{group}: got {value}, expected {expected[group]}")
+        measured[group] = tuple(map(int, value.split("/")))
+    missing = expected.keys() - measured.keys()
+    require(not missing, f"{build}: missing {sorted(missing)}")
+    return measured
+
+
+def check_grid(rows, source):
+    runs = {b: check_run(rows, b, source / f"{b}.txt") for b in BUILDS}
+    # Emit only complete results, taking counts and denominators from the probes.
+    out = csv.writer(sys.stdout, lineterminator="\n")
+    out.writerow(("group", "cases", *BUILDS))
+    for row in rows:
+        group = row["group"]
+        out.writerow([group, runs["base"][group][1], *(runs[b][group][0] for b in BUILDS)])
+    print("All 35 measurements match evidence/aer.csv.", file=sys.stderr)
 
 
 def main():
@@ -59,18 +88,21 @@ def main():
     for r in rows:
         key = r["group"]
         require(int(r["cases"]) == sizes[key], key)
-        for build in ("base", "weights", "spectator", "whole", "joint"):
+        for build in BUILDS:
             fixed = build == "joint" or key == build or (build == "whole" and key.startswith("full"))
             expected = 0 if fixed or key.startswith("control") else sizes[key]
             require(int(r[build]) == expected, f"{key} / {build}")
     totals = [sum(int(r[col]) for r in rows)
-              for col in ("cases", "base", "weights", "spectator", "whole", "joint")]
+              for col in ("cases", *BUILDS)]
     require(totals == [768, 512, 416, 480, 128, 0], "grid totals")
+    require(len(sys.argv) <= 2, "Usage: check.py [BASELINE_FILE | RUN_DIRECTORY]")
+    source = Path(sys.argv[1]) if len(sys.argv) == 2 else None
+    if source and source.is_dir():
+        check_grid(rows, source)
+        return
     print("Snapshot OK: 6 libraries, 9 issues, 9 PRs, 768 grid cases.")
-    if len(sys.argv) > 1:
-        expected = [f"{r['group']} {r['base']}/{r['cases']}" for r in rows]
-        actual = Path(sys.argv[1]).read_text().splitlines()
-        require(sorted(actual) == sorted(expected), "baseline differs from recorded output")
+    if source:
+        check_run(rows, "base", source)
         print("Native baseline matches all seven rows.")
 
 

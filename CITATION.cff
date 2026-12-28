@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "To cite the quantum software audit and its reproduction kit, use this release."
+message: "Cite v1.0.0 for the original audit. For the five-build replay, also cite the commit you ran."
 title: "Quantum software audit: six libraries, executable examples and a controlled MPS comparison"
 type: software
 authors:
@@ -12,8 +12,8 @@ date-released: "2026-12-28"
 abstract: >-
   Nine examples using public Python APIs, a native matrix product state
   comparison on 768 selected cases, and a record of nine proposed changes.
-  The public probe reproduces the original Aer baseline. Four experimental
-  build columns are provided as recorded observations.
+  The comparison covers the original Aer source, three isolated experimental
+  changes and their combination.
 keywords:
   - quantum software
   - software testing

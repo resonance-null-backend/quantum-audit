@@ -4,6 +4,8 @@
 
 [Чотири статті з інтерактивними прикладами](https://resonance-null.github.io/uk/research/) · [SWAP у Lean](https://resonance-null.github.io/uk/research/swap/) · [Норма стану в Aer](https://resonance-null.github.io/uk/research/norm/)
 
+[Три експерименти на Python, англійською](reproduce/three-controls.ipynb) · [Відкрити в Colab](https://colab.research.google.com/github/resonance-null-backend/quantum-audit/blob/main/reproduce/three-controls.ipynb)
+
 За **2 год 27 хв** на домашньому ПК ми перевірили вибрані математичні операції у **6 бібліотеках** і передали розробникам **18 результатів**. Цей час охоплює роботу від початку завантаження коду до останньої публікації на GitHub. Квантовий комп’ютер для цих перевірок не потрібен.
 
 **9 звітів про помилки · 9 пропозицій виправлень**
